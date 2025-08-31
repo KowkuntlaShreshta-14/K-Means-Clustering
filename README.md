@@ -1,1 +1,2 @@
 # K-Means-Clustering
+This project applies the K-Means Clustering algorithm to a self-created dataset to discover natural groupings (clusters) within the data. K-Means is an unsupervised machine learning technique that partitions the data into k clusters by minimizing the variance within each cluster.This project demonstrates data preprocessing, clustering, visualization, and interpretation of the clusters.The notebook used is Google Colab.
